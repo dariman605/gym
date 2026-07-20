@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>shop</title>
+    <link rel="stylesheet" href="/static/pades.css">
+</head>
+<body>
+    <div class="header">        
+        <h1 class="h1-header">SHOP</h1>
+        <p class="h1-header">покупайте все что вздумаеться</p>
+        <div class="header-content">
+            <p>Сила: {{ strength }}</p>
+            <p>Выносливость: {{ stamina }}</p>
+            <p>Энергия: {{ energy }}</p>
+            <p>Деньги: {{ money }}</p>
+            <p>шанс выгорания {{ fortuna }} к 100.000</p>
+        </div>
+
+    </div>
+        
+    <div class="content">
+        <form  class="ze1t" method="POST" action="/baton">
+            <h5 class="info">+50 энергии</h5>
+            <h2 class="main-content">батончик</h2>
+            <p>цена:25 монет</p>
+            <button class="btn" type="submit">купить батончик</button>
+        </form>
+        <form class="ze1t" method="POST" action="/gira">
+            <h5 class="info">+10 к силе за тренировку</h5>
+            <h2 class="main-content">гиря</h2>
+            <p>цена: {{ moneyT }} монет</p>
+            <button class="btn" type="submit">купить гирю</button>
+        </form>
+        <form class="ze1t" method="POST" action="/giras">
+            <h5 class="info">+10 к выносиливости за тренировку</h5>
+            <h2 class="main-content">утяжелитель</h2>
+            <p>цена: {{ moneyS }} монет</p>
+            <button class="btn" type="submit">купить утяжелитель</button>
+        </form>
+        <form  class="ze1t" method="POST" action="/alg">
+            <h5 class="info">убирает стресс и выгорание но и убирает силу с выносливостью</h5>
+            <h2 class="main-content">алкоголь</h2>
+            <p>цена:100 монет</p>
+            <button class="btn" type="submit">купить алкоголь</button>
+        </form>
+    </div>
+    <form action="/">
+        <button class="btn-shop" type="submit">обратно</button>
+    </form>
+</body>
+</html>
+

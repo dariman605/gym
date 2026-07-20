@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/static/pades.css">
+    <title>Симулятор качалки</title>
+</head>
+<body>
+    <div class="header">        
+        <h1 class="h1-header">💪 Симулятор качалки</h1>
+        <div class="header-content">
+            <p>Сила: {{ strength }}</p>
+            <p>Выносливость: {{ stamina }}</p>
+            <p>Энергия: {{ energy }}</p>
+            <p>Деньги: {{ money }}</p>
+            <p>шанс выгорания {{ fortuna }} к 100.000</p>
+        </div>
+    </div>
+    <div class="content">
+        <form method="POST" action="/train">
+            <button class="btn" type="submit">🏋️ Качать железо</button>
+        </form>  
+
+        <form method="POST" action="/trains">
+            <button class="btn" type="submit">пойти побегать</button>
+        </form>  
+    
+        <form method="POST" action="/sleep">
+            <button class="btn" type="submit">😴 Отдохнуть</button>
+        </form>  
+
+        <form method="POST" action="/shop">
+            <button class="btn" type="submit">в магазин>>></button>
+        </form>
+
+        <form method="POST" action="/work">
+            <button class="btn" type="submit">работать</button>
+        </form>
+    </div>
+
+</body>
+</html>
+
